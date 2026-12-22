@@ -512,7 +512,7 @@ By default, R expects there to be at least one space or tab between each of the 
 If the first line of your input file contains the names of the variables in your data separated with the same separator used for the rest of the data, you can pass the `header=TRUE` argument to `read.table` and its variants, and the variables (columns) of your data frame will be named accordingly. Otherwise, names like `V1`, `V2`, etc. will be used.
 
 As an example of how to read data into a data frame, the URL\
-<http://www.stat.berkeley.edu/classes/s133/data/world.txt> contains information about literacy, gross domestic product, income and military expenditures for about 150 countries. Here are the first few lines of the file:
+<https://www.stat.berkeley.edu/~s133/data/world.txt> contains information about literacy, gross domestic product, income and military expenditures for about 150 countries. Here are the first few lines of the file:
 
 ```
 country,gdp,income,literacy,military
@@ -632,7 +632,7 @@ plot(density(world$gdp),main='Density of GDP')
 ## Working with Multiple Data Frames
 
 Suppose we want to add some additional information to our data frame, for example the continents in which the countries can be found. Very often we have information from different sources and it’s very important to combine it correctly. The URL\
-<http://www.stat.berkeley.edu/s133/data/conts.txt> contains the information about the continents. Here are the first few lines of that file:
+<https://www.stat.berkeley.edu/~s133/data/conts.txt> contains the information about the continents. Here are the first few lines of that file:
 
 ```
 country,cont
@@ -802,7 +802,7 @@ The formatting codes are as follows:
 
 (For a complete list of the format codes, see the R help page for the `strptime` function.)
 
-As an example of reading dates, the URL <http://www.stat.berkeley.edu/classes/s133/data/movies.txt> contains the names, release dates, and box office earnings for around 700 of the most popular movies of all time. The first few lines of the input file look like this:
+As an example of reading dates, the URL <https://www.stat.berkeley.edu/~s133/data/movies.txt> contains the names, release dates, and box office earnings for around 700 of the most popular movies of all time. The first few lines of the input file look like this:
 
 :::{note} Editor's note
 The copy of `movies.txt` used to build this page contains 1000 movies.

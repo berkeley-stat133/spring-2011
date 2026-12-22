@@ -239,7 +239,7 @@ reshape(data,idvar='id',varying=list(c('x1','x2','x3')),direction='long')
 
 The trickiest part is noticing that the names of the three varying variables have to be placed in a list.
 
-As another example of the use of reshape, consider a study looking at the BMI (Body Mass Index) of girls over time, measured for two different races. This data can be found in a tab-delimited file at <http://www.stat.berkeley.edu/classes/s133/data/bmi.tab>. The variables in the file are `ID`, `RACE`, `BMI`, and `VISIT`. Suppose we wish to produce a plot of the average BMI versus visit, with separate lines for the two races. We could use `xyplot` from the `lattice` package as follows:
+As another example of the use of reshape, consider a study looking at the BMI (Body Mass Index) of girls over time, measured for two different races. This data can be found in a tab-delimited file at <https://www.stat.berkeley.edu/~s133/data/bmi.tab>. The variables in the file are `ID`, `RACE`, `BMI`, and `VISIT`. Suppose we wish to produce a plot of the average BMI versus visit, with separate lines for the two races. We could use `xyplot` from the `lattice` package as follows:
 
 ```{code-cell} r
 :label: fig-bmi

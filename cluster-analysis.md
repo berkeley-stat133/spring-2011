@@ -70,7 +70,7 @@ In current versions of R, the two functions give the same average-distance resul
 For the hierarchial clustering methods, the dendogram is the main graphical tool for getting insight into a cluster solution. When you use `hclust` or `agnes` to perform a cluster analysis, you can see the dendogram by passing the result of the clustering to the `plot` function.
 
 To illustrate interpretation of the dendogram, we’ll look at a cluster analysis performed on a set of cars from 1978-1979; the data can be found at\
-<http://www.stat.berkeley.edu/classes/s133/data/cars.tab>. Since the data is a tab-delimited file, we use `read.delim`:
+<https://www.stat.berkeley.edu/~s133/data/cars.tab>. Since the data is a tab-delimited file, we use `read.delim`:
 
 ```{code-cell} r
 cars = read.delim('cars.tab',stringsAsFactors=FALSE)

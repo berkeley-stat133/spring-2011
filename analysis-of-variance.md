@@ -245,7 +245,7 @@ To express the idea of an interaction in the R modeling language, we need to int
 
 3.  Is the effect of activity level different depending on race?, or equivalently Is the effect of race different depending on activity level?
 
-The first two questions can be answered by looking at the `race` and `activity` main effects, while the third question describes the `race` by `activity` interaction. The data can be found at <http://www.stat.berkeley.edu/classes/s133/data/activity.csv>. Here are the R statements to run the ANOVA:
+The first two questions can be answered by looking at the `race` and `activity` main effects, while the third question describes the `race` by `activity` interaction. The data can be found at <https://www.stat.berkeley.edu/~s133/data/activity.csv>. Here are the R statements to run the ANOVA:
 
 ```{code-cell} r
 activity = read.csv('activity.csv')

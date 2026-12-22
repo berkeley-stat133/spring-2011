@@ -411,11 +411,12 @@ Code changed or not run:
 
 ## Links (checked December 2026, open)
 
-Links between pages and all images work. These addresses in the text do not:
+Links between pages and all images work. These addresses in the text did not:
 
-1. The links to `http://www.stat.berkeley.edu/classes/s133/...` and the one to `/s133/data/conts.txt`
-   give "not found". The course files are at `https://www.stat.berkeley.edu/~s133/...`. A redirect on
-   the web server would fix them without a change to the text.
+1. The course links went to `http://www.stat.berkeley.edu/classes/s133/...`, and one to
+   `/s133/data/conts.txt`, which are "not found". They now go to
+   `https://www.stat.berkeley.edu/~s133/...`, in the text and in the link (decided). The address
+   in the code in Regular Expressions (`baseurl`) is as he printed it.
 2. `http://www.lavarnd.org` ("Random Numbers") now redirects to a gambling site, and
    `http://swivel.com` (Graphics) is a placeholder page. Both are now in
    backticks, so they are not links (decided).

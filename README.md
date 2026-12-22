@@ -31,4 +31,10 @@ Two pages hold code for `databases.md`, which embeds each cell by its label. Edi
 `data/bmi.tab` and `data/activity.csv` are left out of version control. They hold individual
 measurements (race and BMI, with a study ID or activity level), and we have not confirmed that
 they may be redistributed. `programming.md` needs the first and `analysis-of-variance.md` the
-second, so the build fails without them. Copy them from `web/data/` in the original course files.
+second, so the build fails without them. Download them first:
+
+    for f in bmi.tab activity.csv; do curl -sSfL -o data/$f https://www.stat.berkeley.edu/~s133/data/$f; done
+
+`.github/workflows/publish.yml` builds the book on each push to `main`. It publishes the book at
+<https://stat133.berkeley.edu/spring-2011/> once the repository is public and Pages is set to use
+GitHub Actions. `ISSUES.md` lists where the text and the code disagree, and each change to the code.

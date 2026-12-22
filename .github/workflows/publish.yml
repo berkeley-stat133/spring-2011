@@ -1,0 +1,52 @@
+# Builds the book on every push. Publishes it to GitHub Pages only when the repository is
+# public and Pages is set to use GitHub Actions (Settings > Pages > Source).
+name: Build and publish
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      # The site is served from stat133.berkeley.edu/<repository name>/
+      BASE_URL: /${{ github.event.repository.name }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: prefix-dev/setup-pixi@v0.11.4
+        with:
+          locked: true
+      - name: Download the data that is not in the repository
+        run: |
+          for f in bmi.tab activity.csv; do
+            curl -sSfL --retry 3 -o "data/$f" "https://www.stat.berkeley.edu/~s133/data/$f"
+          done
+          sha256sum -c data/downloads.sha256
+      - run: pixi run --locked build
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _build/html
+
+  publish:
+    if: ${{ !github.event.repository.private }}
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v5

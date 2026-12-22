@@ -12,7 +12,7 @@ setwd('data')
 
 ## More on Plotting
 
-We’ve seen the usage of some basic graphics functions in previous lectures, but there are still a few points that should be covered before we study more advanced graphics commands. One issue has to do with multiple lines on a plot. In addition to the high-level `plot` command, R provides the `points` and `lines` functions, which can add new data to a plot. Consider the nationwide Community Health Data, available at the website <http://communityhealth.hhs.gov>. The data is available in a zip file, which contains a number of CSV files containing information recorded for each county in the USA. One such file, containing information about various risk factors and access to health care in the counties can be found on the class website:<http://www.stat.berkeley.edu/classes/s133/data/RISKFACTORSANDACCESSTOCARE.csv>. First, we’ll read in the data, and look at the first few records:
+We’ve seen the usage of some basic graphics functions in previous lectures, but there are still a few points that should be covered before we study more advanced graphics commands. One issue has to do with multiple lines on a plot. In addition to the high-level `plot` command, R provides the `points` and `lines` functions, which can add new data to a plot. Consider the nationwide Community Health Data, available at the website <http://communityhealth.hhs.gov>. The data is available in a zip file, which contains a number of CSV files containing information recorded for each county in the USA. One such file, containing information about various risk factors and access to health care in the counties can be found on the class website:<https://www.stat.berkeley.edu/~s133/data/RISKFACTORSANDACCESSTOCARE.csv>. First, we’ll read in the data, and look at the first few records:
 
 ```{code-cell} r
 risk = read.csv('RISKFACTORSANDACCESSTOCARE.csv')
@@ -269,7 +269,7 @@ Here’s the result:
 
 We’ve looked at some data about different countries around the world, but so far we haven’t taken advantage of the fact that the data has a geographic origin (other than trying to see if relationships were different among different continents by using color to represent continent in scatterplots.) The R library `maps` gives us the ability to use different colors to represent values of variables on actual maps of the world or the United States. A current concern in the United States has to do with the number of people without health insurance. Since this continues to be of great concern, it would be interesting to see if there are geographic patterns to the rate of ininsured adults in the different states.
 
-The data for this example comes from the `swivel.com` website, and can be downloaded from the class website from <http://www.stat.berkeley.edu/classes/s133/data/insurance.csv>.
+The data for this example comes from the `swivel.com` website, and can be downloaded from the class website from <https://www.stat.berkeley.edu/~s133/data/insurance.csv>.
 
 ```{code-cell} r
 library(maps)
@@ -400,7 +400,7 @@ The map appears below:
 ![](#fig-obes)
 
 As an example of using the county maps, we can use another one of the Community Health data sets, this one concerned with demographics. It’s located at\
-<http://www.stat.berkeley.edu/classes/s133/data/DEMOGRAPHICS.csv>. The first step is to read the data into R. We’ll concentrate on the variable `Hispanic`, which gives the percentage of Hispanics in each county.
+<https://www.stat.berkeley.edu/~s133/data/DEMOGRAPHICS.csv>. The first step is to read the data into R. We’ll concentrate on the variable `Hispanic`, which gives the percentage of Hispanics in each county.
 
 ```{code-cell} r
 demo = read.csv('DEMOGRAPHICS.csv')
@@ -688,7 +688,7 @@ Univariate displays are plots that are concerned with the distribution of a sing
 
 A simple but surprisingly useful display for small to moderate amounts of univariate data is the dotplot. Each observation’s value for a variable is plotted as a dot along a line that spans the range of the variable’s value. In the usual case, there will be several such lines, one for each level of a grouping variable, making it very easy to spot differences in the variable’s distribution for different groups.
 
-To illustrate, we’ll use a a data set from a wine recognition experiment where a number of chemical and other measurements were taken on wines from three cultivars. The data is available at <http://www.stat.berkeley.edu/classes/s133/data/wine.data>; information about the variables is at <http://www.stat.berkeley.edu/classes/s133/data/wine.names> Suppose we are interested in comparing the alcohol level of wines from the three different cultivars:
+To illustrate, we’ll use a a data set from a wine recognition experiment where a number of chemical and other measurements were taken on wines from three cultivars. The data is available at <https://www.stat.berkeley.edu/~s133/data/wine.data>; information about the variables is at <https://www.stat.berkeley.edu/~s133/data/wine.names> Suppose we are interested in comparing the alcohol level of wines from the three different cultivars:
 
 ```{code-cell} r
 :label: fig-dpalc

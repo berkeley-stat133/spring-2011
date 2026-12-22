@@ -81,7 +81,7 @@ Documents that conform to these rules are said to be well-formed, and this is th
 
 ## A Simple Example
 
-Let’s start with a very simple example to introduce the XML library and some of the strategies we’ll need to use when working with XML. The example we’ll use is a catalog of plants. (You can find the XML document at <http://www.stat.berkeley.edu/classes/s133/data/plant_catalog.xml>.) Here’s what the beginning of the file looks like:
+Let’s start with a very simple example to introduce the XML library and some of the strategies we’ll need to use when working with XML. The example we’ll use is a catalog of plants. (You can find the XML document at <https://www.stat.berkeley.edu/~s133/data/plant_catalog.xml>.) Here’s what the beginning of the file looks like:
 
 ```xml
 <?xml version="1.0" encoding="ISO-8859-1"?>^M
@@ -168,7 +168,7 @@ head(plants)
 
 ## More Complex Example
 
-For more complex documents, a few other tools are useful. To illustrate, we’ll look at a file that uses Geographic Markup Language, or GML. This file (which you can find at <http://www.stat.berkeley.edu/classes/s133/data/counties.gml> contains the x- and y-coordinates of the county centers for each state in the United States. Information like this would be difficult to store in a less structured environment, because each state has a different number of counties. If we were going to read it into a database, we might want to have a separate table for each state; in some programs, we’d have to force it into a rectangular form, even though it wouldn’t be that efficient. If we were using a spreadsheet, we might want to put all the information in a single spreadsheet, with a separate heading for each state. In R, a reasonable way to store the data would be in a list, with a separate data frame for each state. Thus, providing the data in a form that could be easily converted to any of those formats is essential, and that’s just what XML does for us.
+For more complex documents, a few other tools are useful. To illustrate, we’ll look at a file that uses Geographic Markup Language, or GML. This file (which you can find at <https://www.stat.berkeley.edu/~s133/data/counties.gml> contains the x- and y-coordinates of the county centers for each state in the United States. Information like this would be difficult to store in a less structured environment, because each state has a different number of counties. If we were going to read it into a database, we might want to have a separate table for each state; in some programs, we’d have to force it into a rectangular form, even though it wouldn’t be that efficient. If we were using a spreadsheet, we might want to put all the information in a single spreadsheet, with a separate heading for each state. In R, a reasonable way to store the data would be in a list, with a separate data frame for each state. Thus, providing the data in a form that could be easily converted to any of those formats is essential, and that’s just what XML does for us.
 
 The first steps are the same as the previous example; loading the library, parsing the tree, and extracting the root.
 

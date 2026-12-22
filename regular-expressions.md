@@ -235,7 +235,7 @@ Up until now, we’ve been working with text that’s already been formatted to 
 
 `readLines` also accepts connections, which are objects in R that represent an alternative form of input, such as a pipe or a zipped file. Take a look at the help file for `connections` for more information on this capability.
 
-For moderate-sized problems that aren’t too complex, using `readLines` in its default mode (reading all the lines of input into a vector of character strings) will usually be the best way to solve your problem, because most of the functions you’ll use with such data are vectorized, and can operate on every line at once. As a simple example, suppose we wanted to get the names of all the files containing notes for this class. A glance at the page <http://www.stat.berkeley.edu/classes/s133/schedule.html> indicates that all the online notes can be found on lines like this one:
+For moderate-sized problems that aren’t too complex, using `readLines` in its default mode (reading all the lines of input into a vector of character strings) will usually be the best way to solve your problem, because most of the functions you’ll use with such data are vectorized, and can operate on every line at once. As a simple example, suppose we wanted to get the names of all the files containing notes for this class. A glance at the page <https://www.stat.berkeley.edu/~s133/schedule.html> indicates that all the online notes can be found on lines like this one:
 
 ```html
 <tr><td> Jan 23 </td><td> <a href="Unix.html">Introduction to UNIX</a></td></tr>

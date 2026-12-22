@@ -195,7 +195,7 @@ Once your program has received the information from a user’s web browser, any 
 ## A First CGI program with R
 
 As a simple way of getting started with CGI programming, let’s take the output from the first simple form that we created and see how the information gets translated from the CGI environment into the R environment. I’m assuming that your SCF account is `s133xx` and that you’ve followed the instructions at\
-<http://www.stat.berkeley.edu/classes/s133/projects/tech/Cgiprogs.html> to prepare your account to use CGI scripting. Typically, you would put the page containing the html in your `public_html` directory. Suppose the following is placed in a file called `form1.html` in your `public_html` directory:
+<https://www.stat.berkeley.edu/~s133/projects/tech/Cgiprogs.html> to prepare your account to use CGI scripting. Typically, you would put the page containing the html in your `public_html` directory. Suppose the following is placed in a file called `form1.html` in your `public_html` directory:
 
 ```html
 <html>

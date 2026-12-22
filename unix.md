@@ -4,7 +4,7 @@ title: Unix
 
 ## Software for Remote Access
 
-To learn about the software you’ll need to access the SCF UNIX machines remotely see [Accessing the SCF remotely](http://www.stat.berkeley.edu/classes/s133/remote.html). To see a list of all the SCF computers go to the [Computer Grid](http://www.stat.berkeley.edu/cgi-bin/ingrid.cgi) page.
+To learn about the software you’ll need to access the SCF UNIX machines remotely see [Accessing the SCF remotely](https://www.stat.berkeley.edu/~s133/remote.html). To see a list of all the SCF computers go to the [Computer Grid](http://www.stat.berkeley.edu/cgi-bin/ingrid.cgi) page.
 
 ## Basics of Unix
 
