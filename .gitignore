@@ -1,0 +1,8 @@
+.pixi/
+.jupyter/
+_build/
+data/movies.rda
+data/world.csv
+# individual health data: terms of use not confirmed (see README.md)
+data/bmi.tab
+data/activity.csv

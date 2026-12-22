@@ -1,0 +1,10 @@
+/* These plots are shown lower down, where the original notes show them. */
+.plot-below [data-name="outputs-container"] { display: none; }
+
+/* SQL results: left-aligned, with long listings in a scrolling box */
+.sql-result [data-name="outputs-container"] { max-height: 26rem; overflow: auto; }
+.sql-result table { width: auto; margin: 0; }
+.sql-result th, .sql-result td { text-align: left !important; white-space: normal !important; max-width: 20rem; padding: 0.15rem 1.5rem 0.15rem 0.5rem; }
+
+/* The bash kernel sends its output one line at a time: close the gaps between lines */
+.shell-result [data-name="outputs-container"] * { margin-top: 0 !important; margin-bottom: 0 !important; padding-top: 0 !important; padding-bottom: 0 !important; }

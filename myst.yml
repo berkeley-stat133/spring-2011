@@ -1,0 +1,37 @@
+version: 1
+project:
+  title: Concepts in Computing with Data
+  description: Stat 133 class notes by Phil Spector, with live code
+  authors:
+    - name: Phil Spector
+  toc:
+    - file: index.md
+    - file: introduction.md
+    - file: r-language.md
+    - file: unix.md
+    - file: regular-expressions.md
+    - file: graphics.md
+    - file: databases.md
+    - file: albums-shell.md
+      hidden: true
+    - file: albums-sql.md
+      hidden: true
+    - file: cluster-analysis.md
+    - file: xml.md
+    - file: programming.md
+    - file: classification.md
+    - file: random-numbers.md
+    - file: guis.md
+    - file: cgi.md
+    - file: smoothers.md
+    - file: linear-regression.md
+    - file: analysis-of-variance.md
+  exclude:
+    - README.md
+    - tools/**
+site:
+  # Pinned: 'book-theme' alone would download whatever is newest
+  template: https://github.com/myst-templates/book-theme/archive/4c368fe4d6f73889e273b4e85a12dd7136fb50e4.zip
+  title: Concepts in Computing with Data
+  options:
+    style: book.css
